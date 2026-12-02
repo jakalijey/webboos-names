@@ -1,0 +1,10 @@
+{
+  "name": "Nimiq names",
+  "tlds": [
+    ".nim"
+  ],
+  "chain": "Nimiq",
+  "website": "https://nimiq.com",
+  "status": "opens",
+  "how": "The name's Hive site, or the server its owner set, is opened."
+}

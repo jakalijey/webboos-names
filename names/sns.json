@@ -1,0 +1,10 @@
+{
+  "name": "Solana Name Service",
+  "tlds": [
+    ".sol"
+  ],
+  "chain": "Solana",
+  "website": "https://sns.id",
+  "status": "opens",
+  "how": "The name's url record is read; when it has none, an info page about the name is shown."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Heylogram TV names",
+  "tlds": [
+    ".heylogramtv"
+  ],
+  "chain": "Polygon",
+  "website": "https://heylogram.com",
+  "status": "opens",
+  "how": "name.heylogramtv opens name.heylogram.com."
+}

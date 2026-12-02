@@ -1,0 +1,10 @@
+{
+  "name": "Freename",
+  "tlds": [
+    "user-created TLDs"
+  ],
+  "chain": "several",
+  "website": "https://freename.com",
+  "status": "info-page",
+  "how": "Names that are not found in DNS are looked up on Freename; an info page shows the name and its network."
+}

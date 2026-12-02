@@ -1,0 +1,10 @@
+{
+  "name": "Ethereum Name Service",
+  "tlds": [
+    ".eth"
+  ],
+  "chain": "Ethereum",
+  "website": "https://ens.domains",
+  "status": "opens",
+  "how": "The name's contenthash record is read from Ethereum. IPFS and IPNS sites are fetched and checked against their CID, with no gateway site in between."
+}

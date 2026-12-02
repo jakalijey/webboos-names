@@ -1,0 +1,11 @@
+{
+  "name": "Kaia Name Service",
+  "tlds": [
+    ".klay",
+    ".kaia"
+  ],
+  "chain": "Kaia",
+  "website": "https://klaytn.domains",
+  "status": "opens",
+  "how": "The name's url record is opened; when it has none, the name's profile page is shown."
+}

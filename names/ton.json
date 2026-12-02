@@ -1,0 +1,10 @@
+{
+  "name": "TON DNS",
+  "tlds": [
+    ".ton"
+  ],
+  "chain": "TON",
+  "website": "https://dns.ton.org",
+  "status": "opens",
+  "how": "TON sites are opened through the official TON proxy; when that fails, an info page about the name is shown."
+}

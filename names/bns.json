@@ -1,0 +1,10 @@
+{
+  "name": "Bitcoin Name System",
+  "tlds": [
+    ".btc"
+  ],
+  "chain": "Stacks (Bitcoin)",
+  "website": "https://bns.one",
+  "status": "info-page",
+  "how": "An info page about the name and its owner is shown."
+}

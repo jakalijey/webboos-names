@@ -1,0 +1,10 @@
+{
+  "name": "NEAR accounts",
+  "tlds": [
+    ".near"
+  ],
+  "chain": "NEAR",
+  "website": "https://near.org",
+  "status": "opens",
+  "how": "A NEAR account is the name. The page is read from the account contract's web4_get method on chain, with no gateway site."
+}

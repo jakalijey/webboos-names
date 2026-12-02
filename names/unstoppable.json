@@ -1,0 +1,33 @@
+{
+  "name": "Unstoppable Domains",
+  "tlds": [
+    ".crypto",
+    ".x",
+    ".nft",
+    ".wallet",
+    ".bitcoin",
+    ".dao",
+    ".888",
+    ".zil",
+    ".blockchain",
+    ".polygon",
+    ".unstoppable",
+    ".klever",
+    ".hi",
+    ".kresus",
+    ".anime",
+    ".manga",
+    ".binanceus",
+    ".go",
+    ".pudgy",
+    ".austin",
+    ".bitget",
+    ".clay",
+    ".xmr",
+    ".pog"
+  ],
+  "chain": "Polygon / Ethereum",
+  "website": "https://unstoppabledomains.com",
+  "status": "opens",
+  "how": "Records are read on chain: a web address is opened, an IPFS site is fetched."
+}
